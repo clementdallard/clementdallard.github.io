@@ -1,8 +1,107 @@
 1:"$Sreact.fragment"
 2:I[3794,["/_next/static/chunks/6523b86afe1a1487.js","/_next/static/chunks/60357dbefb2df438.js","/_next/static/chunks/d026181ac5beee1c.js"],"PublicationsClient"]
-40:I[40810,["/_next/static/chunks/1f93a02967c96915.js","/_next/static/chunks/c23c0c7f89475ba0.js"],"OutletBoundary"]
-41:"$Sreact.suspense"
-3:T624,The Chromatic Sum problem asks, given a graph $G$ and an integer $k$,
+44:I[40810,["/_next/static/chunks/1f93a02967c96915.js","/_next/static/chunks/c23c0c7f89475ba0.js"],"OutletBoundary"]
+45:"$Sreact.suspense"
+3:T433,The Gem is the graph obtained from an induced path on four vertices by
+adding a vertex adjacent to all vertices of the path. We study graphs
+excluding the Gem as an induced minor. This class is a natural
+boundary case in the theory of induced minors: it appears in the known
+classifications for well-quasi-ordering, bounded clique-width, and the
+complexity of Graph Isomorphism on $H$-induced-minor-free graphs. We
+give a complete structural characterization of this class. Our
+characterization reduces the general case to the blocks of the graph
+and shows that every 2-connected, Gem-induced-minor-free graph is a
+cograph, is isomorphic to $C_6^-$, or admits a 2-separator whose
+components are either cograph components complete to the separator or
+path-like components. In particular, every 3-connected,
+Gem-induced-minor-free graph other than $C_6^-$ is a cograph. As an
+algorithmic consequence, we obtain a practical linear-time recognition
+algorithm for Gem-induced-minor-free graphs. Finally, we prove that
+every Gem-induced-minor-free graph has clique-width at most 6.4:T81b,@inproceedings{DS_ISAAC2026,
+  title          = {{The Structure of Gem-Induced-Minor-Free Graphs}},
+  author         = {Dallard, Clément and Schnyder, Cindy},
+  abstract       = {The Gem is the graph obtained from an induced path on four vertices by
+adding a vertex adjacent to all vertices of the path. We study graphs
+excluding the Gem as an induced minor. This class is a natural
+boundary case in the theory of induced minors: it appears in the known
+classifications for well-quasi-ordering, bounded clique-width, and the
+complexity of Graph Isomorphism on $H$-induced-minor-free graphs. We
+give a complete structural characterization of this class. Our
+characterization reduces the general case to the blocks of the graph
+and shows that every 2-connected, Gem-induced-minor-free graph is a
+cograph, is isomorphic to $C_6^-$, or admits a 2-separator whose
+components are either cograph components complete to the separator or
+path-like components. In particular, every 3-connected,
+Gem-induced-minor-free graph other than $C_6^-$ is a cograph. As an
+algorithmic consequence, we obtain a practical linear-time recognition
+algorithm for Gem-induced-minor-free graphs. Finally, we prove that
+every Gem-induced-minor-free graph has clique-width at most 6.},
+  address        = {Dagstuhl, Germany},
+  annote         = {Keywords: induced minor, gem, separator, clique-width, cograph},
+  booktitle      = {37th International Symposium on Algorithms and Computation},
+  day            = {02},
+  doi            = {10.4230/LIPIcs.ISAAC.2026.26},
+  editor         = {Chen, Lin and Megow, Nicole},
+  isbn           = {978-3-95977-457-4},
+  issn           = {1868-8969},
+  month          = {12},
+  pages          = {26:1--26:16},
+  publisher      = {Schloss Dagstuhl -- Leibniz-Zentrum für Informatik},
+  series         = {Leibniz International Proceedings in Informatics (LIPIcs)},
+  shortbooktitle = {ISAAC},
+  url            = {https://doi.org/10.4230/LIPIcs.ISAAC.2026.26},
+  urn            = {urn:nbn:de:0030-drops-282420},
+  volume         = {399},
+  year           = {2026},
+}5:T4e8,In a hereditary graph class $\mathcal{G}$, the treewidth of a graph in
+$\mathcal{G}$ is bounded by a function of the size of a largest clique
+minor of the graph if and only if the class $\mathcal{G}$ excludes
+some planar graph as an induced minor. Campbell et al. (arXiv 2024)
+conjectured that such a bounding function can always be chosen to be
+linear. We verify this conjecture for several classes of graphs
+(including even-hole-free graphs) and show that if a hereditary graph
+class $\mathcal{G}$ has dominated binary-weighted balanced separators,
+then the bounding function can be taken to be in ${O(h \log h)}$,
+where $h$ is the Hadwiger number. We say that $\mathcal{G}$ has
+dominated binary-weighted balanced separators if, for every ${G \in
+\mathcal{G}}$ and every $\mathsf{w} \colon V(G) \to \{0,1\}$, there is
+a set ${D \subseteq V(G)}$ of bounded size so that deleting the closed
+neighbourhood $N_G[D]$ of $D$ leaves each component with at most a
+fixed fraction of the total weight of $G$. Our result reduces the
+quasi-linear weakening of the conjecture of Campbell et al. to a
+conjecture of Gartland and Lokshtanov stating that every graph class
+excluding a planar graph as an induced minor admits dominated
+binary-weighted balanced separators.6:T706,@misc{DGM2026,
+  title         = {{Treewidth versus Hadwiger number: Graph classes with dominated balanced separators are quasi-linearly treewidth-Hadwiger bounded}},
+  author        = {Dallard, Clément and Gollin, J. Pascal and Munaro, Andrea},
+  abstract      = {In a hereditary graph class $\mathcal{G}$, the treewidth of a graph in
+$\mathcal{G}$ is bounded by a function of the size of a largest clique
+minor of the graph if and only if the class $\mathcal{G}$ excludes
+some planar graph as an induced minor. Campbell et al. (arXiv 2024)
+conjectured that such a bounding function can always be chosen to be
+linear. We verify this conjecture for several classes of graphs
+(including even-hole-free graphs) and show that if a hereditary graph
+class $\mathcal{G}$ has dominated binary-weighted balanced separators,
+then the bounding function can be taken to be in ${O(h \log h)}$,
+where $h$ is the Hadwiger number. We say that $\mathcal{G}$ has
+dominated binary-weighted balanced separators if, for every ${G \in
+\mathcal{G}}$ and every $\mathsf{w} \colon V(G) \to \{0,1\}$, there is
+a set ${D \subseteq V(G)}$ of bounded size so that deleting the closed
+neighbourhood $N_G[D]$ of $D$ leaves each component with at most a
+fixed fraction of the total weight of $G$. Our result reduces the
+quasi-linear weakening of the conjecture of Campbell et al. to a
+conjecture of Gartland and Lokshtanov stating that every graph class
+excluding a planar graph as an induced minor admits dominated
+binary-weighted balanced separators.},
+  archiveprefix = {arXiv},
+  day           = {10},
+  doi           = {10.48550/arXiv.2611.14070},
+  eprint        = {2611.14070},
+  month         = {11},
+  primaryclass  = {math.CO},
+  url           = {https://doi.org/10.48550/arXiv.2611.14070},
+  year          = {2026},
+}7:T624,The Chromatic Sum problem asks, given a graph $G$ and an integer $k$,
 whether $G$ admits a colouring $c$ with sum $\sum_{v\in V}c(v) \leq
 k$. We study the complexity of Chromatic Sum on graph classes defined
 by some set of forbidden graphs. First, we show that three known
@@ -25,7 +124,7 @@ complete complexity classification for Chromatic Sum on $H$-free
 graphs, as well as for several other problems. We justify the choice
 of this framework by proving that Chromatic Sum is NP-complete for
 graphs of clique-width at most $3$. This result complements a known
-polynomial-time result for graphs of clique-width at most $2$.4:T824,@misc{DPL2026,
+polynomial-time result for graphs of clique-width at most $2$.8:T824,@misc{DPL2026,
   title         = {{Determining the Complexity of Chromatic Sum in Classes Defined by a Set of Forbidden Graphs}},
   author        = {Dallard, Clément and Paulusma, Daniël and van Leeuwen, Erik Jan},
   abstract      = {The Chromatic Sum problem asks, given a graph $G$ and an integer $k$,
@@ -60,7 +159,7 @@ polynomial-time result for graphs of clique-width at most $2$.},
   primaryclass  = {math.CO},
   year          = {2026},
   url           = {https://doi.org/10.48550/arXiv.2607.00263},
-}5:T45b,For a graph $G$, we denote by $\alpha(G)$ the size of a maximum
+}9:T45b,For a graph $G$, we denote by $\alpha(G)$ the size of a maximum
 independent set and by $\omega(G)$ the size of a maximum clique in
 $G$. Our paper lies on the edge of two lines of research, related to
 $\alpha$ and $\omega$, respectively. One of them studies
@@ -76,7 +175,7 @@ $\omega$ in $\mathcal{G}$. If the reverse implication also holds, we
 say that $\rho$ is awesome. Otherwise, we say that $\rho$ is awful. In
 the present paper, we identify a number of awesome and awful graph
 parameters, derive some algorithmic applications of awesomeness, and
-propose a number of open problems related to these notions.6:T643,@misc{B-SDLMZ2025,
+propose a number of open problems related to these notions.a:T643,@misc{B-SDLMZ2025,
   title         = {{Awesome graph parameters}},
   author        = {Štorgel, Kenny Bešter and Dallard, Clément and Lozin, Vadim and Milanič, Martin and Zamaraev, Viktor},
   abstract      = {For a graph $G$, we denote by $\alpha(G)$ the size of a maximum
@@ -104,7 +203,7 @@ propose a number of open problems related to these notions.},
   year          = {2025},
   day           = {07},
   url           = {https://doi.org/10.48550/arXiv.2511.05285},
-}7:T47d,The $H$-Induced Minor Containment problem ($H$-IMC) consists in
+}b:T47d,The $H$-Induced Minor Containment problem ($H$-IMC) consists in
 deciding if a fixed graph $H$ is an induced minor of a graph $G$ given
 as input, that is, whether $H$ can be obtained from $G$ by deleting
 vertices and contracting edges. Equivalently, the problem asks if
@@ -120,7 +219,7 @@ families of graphs $H$ that enjoy such properties. Moreover, we show
 that if the input graph $G$ excludes long induced paths, then $H$-IMC
 is polynomial-time solvable for any fixed graph $H$. As a byproduct of
 our results, this implies that $H$-IMC is polynomial-time solvable for
-all graphs $H$ with at most $5$ vertices, except for three open cases.8:T688,@misc{DDHP2025,
+all graphs $H$ with at most $5$ vertices, except for three open cases.c:T688,@misc{DDHP2025,
   title         = {{Induced Minor Models. II. Sufficient conditions for polynomial-time detection of induced minors}},
   author        = {Dallard, Clément and Dumas, Maël and Hilaire, Claire and Perez, Anthony},
   abstract      = {The $H$-Induced Minor Containment problem ($H$-IMC) consists in
@@ -148,7 +247,7 @@ all graphs $H$ with at most $5$ vertices, except for three open cases.},
   year          = {2024},
   day           = {30},
   url           = {https://doi.org/10.48550/arXiv.2501.00161},
-}9:T52c,We consider the task of allocating indivisible items to agents, when
+}d:T52c,We consider the task of allocating indivisible items to agents, when
 the agents’ preferences over the items are identical. The preferences
 are captured by means of a directed acyclic graph, with vertices
 representing items and an edge $(a,b)$, meaning that each of the
@@ -167,7 +266,7 @@ matchings. These findings are complemented with fixed parameter
 tractability results related to path modules and independent set
 modules. Techniques employed in the paper include bottleneck
 assignment problem, greedy algorithm, dynamic programming, maximum
-network flow, and integer linear programming.a:T87e,@article{CDDLMMP2025,
+network flow, and integer linear programming.e:T87e,@article{CDDLMMP2025,
   title         = {{Minimizing maximum dissatisfaction in the allocation of indivisible items under a common preference graph}},
   author        = {Chiarelli, Nina and Dallard, Clément and Darmann, Andreas and Lendl, Stefan and Milanič, Martin and Muršič, Peter and Pferschy, Ulrich},
   abstract      = {We consider the task of allocating indivisible items to agents, when
@@ -202,7 +301,7 @@ network flow, and integer linear programming.},
   year          = {2025},
   month         = {11},
   url           = {https://doi.org/10.1016/j.disopt.2025.100913},
-}b:T722,The independence number of a tree decomposition is the maximum of the
+}f:T722,The independence number of a tree decomposition is the maximum of the
 independence numbers of the subgraphs induced by its bags. The
 tree-independence number of a graph is the minimum independence number
 of a tree decomposition of it. Several NP-hard graph problems, like
@@ -228,7 +327,7 @@ in the running time is unavoidable for any approximation algorithm for
 the tree-independence number. Our second result is that the exact
 computation of the tree-independence number is para-NP-hard: We show
 that for every constant $k\geq 4$ it is NP-complete to decide whether
-a given graph has the tree-independence number at most $k$.c:Ta4f,@article{DFGKM2025,
+a given graph has the tree-independence number at most $k$.10:Ta4f,@article{DFGKM2025,
   title         = {{Computing Tree Decompositions with Small Independence Number}},
   author        = {Dallard, Clément and Fomin, Fedor V. and Golovach, Petr A. and Korhonen, Tuukka and Milanič, Martin},
   abstract      = {The independence number of a tree decomposition is the maximum of the
@@ -275,7 +374,7 @@ a given graph has the tree-independence number at most $k$.},
   pages         = {12:1--12:25},
   month         = {01},
   day           = {31},
-}d:T45d,Motivated by a question of Galby, Munaro, and Yang (SoCG 2023) asking
+}11:T45d,Motivated by a question of Galby, Munaro, and Yang (SoCG 2023) asking
 whether every graph class of bounded layered tree-independence number
 admits clique-based separators of sublinear weight, we investigate
 relations between layered tree-independence number, weight of
@@ -292,7 +391,7 @@ problems such as Max Weight Independent Set and Min
 Weight Feedback Vertex Set on several geometric intersection graphs.
 Finally, we conjecture that every fractionally
 tree-independence-number-fragile graph class has bounded independence
-degeneracy.e:T65b,@misc{DMMY2025,
+degeneracy.12:T65b,@misc{DMMY2025,
   title         = {{Layered tree-independence number and clique-based separators}},
   author        = {Dallard, Clément and Milanič, Martin and Munaro, Andrea and Yang, Shizhou},
   abstract      = {Motivated by a question of Galby, Munaro, and Yang (SoCG 2023) asking
@@ -321,7 +420,7 @@ degeneracy.},
   year          = {2025},
   day           = {14},
   url           = {https://doi.org/10.48550/arXiv.2506.12424},
-}f:T476,@misc{CDM2025,
+}13:T476,@misc{CDM2025,
   title         = {{On constrained intersection representations of graphs and digraphs}},
   author        = {Cicalese, Ferdinando and Dallard, Clément and Milanič, Martin},
   abstract      = {We study the problem of determining optimal directed intersection
@@ -342,7 +441,7 @@ representations of graphs and digraphs.},
   year          = {2025},
   day           = {25},
   url           = {https://doi.org/10.48550/arXiv.2504.18365},
-}10:T4f9,A graph $H$ is an induced minor of $G$ if there exists an
+}14:T4f9,A graph $H$ is an induced minor of $G$ if there exists an
 induced minor model of $H$ in $G$, that is, a collection of
 pairwise disjoint subsets of vertices of $G$ labeled by the vertices
 of $H$, each inducing a connected subgraph in $G$, such that two
@@ -361,7 +460,7 @@ recognizing graphs that do not contain $K_{2,3}$ as an induced minor,
 which revolves around the idea of detecting the induced subgraphs
 whose presence is forced when the input graph contains $K_{2,3}$ as an
 induced minor. It turns out that all these induced subgraphs are
-Truemper configurations.11:T7bc,@article{BDDHMPT2025,
+Truemper configurations.15:T7bc,@article{BDDHMPT2025,
   title         = {{Induced minor models. I. Structural properties and algorithmic consequences}},
   author        = {Bousquet, Nicolas and Dallard, Clément and Dumas, Maël and Hilaire, Claire and Milanič, Martin and Perez, Anthony and Trotignon, Nicolas},
   abstract      = {A graph $H$ is an induced minor of $G$ if there exists an
@@ -395,7 +494,7 @@ Truemper configurations.},
   month         = {05},
   issn          = {0022-0000},
   url           = {https://doi.org/10.1016/j.jcss.2025.103738},
-}12:T6e4,@inproceedings{DDHP2025_1,
+}16:T6e4,@inproceedings{DDHP2025_1,
   title          = {{Sufficient Conditions for Polynomial-Time Detection of Induced Minors}},
   author         = {Dallard, Clément and Dumas, Maël and Hilaire, Claire and Perez, Anthony},
   abstract       = {The $H$-Induced Minor Containment problem ($H$-IMC) consists in
@@ -428,7 +527,7 @@ open cases.},
   month          = {02},
   day            = {7},
   issn           = {0302-9743},
-}13:T5d2,Many recent works address the question of characterizing induced
+}17:T5d2,Many recent works address the question of characterizing induced
 obstructions to bounded treewidth. In 2022, Lozin and Razgon
 completely answered this question for graph classes defined by
 finitely many forbidden induced subgraphs. Their result also implies a
@@ -450,7 +549,7 @@ tree-independence number of $P_4$-free graphs, which implies a
 linear-time algorithm for its computation. Applying the algorithmic
 framework provided in a previous paper of the series leads to
 polynomial-time algorithms for the Maximum Weight Independent Set
-problem in an infinite family of graph classes.14:T826,@misc{DKKMMSW2024,
+problem in an infinite family of graph classes.18:T826,@misc{DKKMMSW2024,
   title         = {{Treewidth versus clique number. IV. Tree-independence number of graphs excluding an induced star}},
   author        = {Dallard, Clément and Krnc, Matjaž and Kwon, O-joung and Milanič, Martin and Munaro, Andrea and Štorgel, Kenny and Wiederrecht, Sebastian},
   abstract      = {Many recent works address the question of characterizing induced
@@ -484,7 +583,7 @@ problem in an infinite family of graph classes.},
   url           = {https://doi.org/10.48550/arXiv.2402.11222},
   year          = {2024},
   day           = {17},
-}15:T527,@inproceedings{DDHMPT_IWOCA2024,
+}19:T527,@inproceedings{DDHMPT_IWOCA2024,
   title          = {{Detecting $K_{2,3}$ as an Induced Minor}},
   author         = {Dallard, Clément and Dumas, Maël and Hilaire, Claire and Milanič, Martin and Perez, Anthony and Trotignon, Nicolas},
   abstract       = {We consider a natural generalization of chordal graphs, in which every
@@ -509,7 +608,7 @@ configurations.},
   day            = {22},
   issn           = {0302-9743},
   url            = {https://doi.org/10.1007/978-3-031-63021-7_12},
-}16:T578,Allocating indivisible items among a set of agents is a frequently
+}1a:T578,Allocating indivisible items among a set of agents is a frequently
 studied discrete optimization problem. In the setting considered in
 this work, the agents' preferences over the items are assumed to be
 identical. We consider a very recent measure for the overall quality
@@ -529,7 +628,7 @@ polynomially solvable for two agents on general preference graphs. For
 an arbitrary number of agents, we derive polynomial-time algorithms
 for relevant restrictions of the underlying undirected graph. These
 are trees and, among the graphs of treewidth two, series-parallel
-graphs and cactus graphs.17:T813,@article{CDDLMMP2024,
+graphs and cactus graphs.1b:T813,@article{CDDLMMP2024,
   title         = {{Allocation of Indivisible Items With a Common Preference Graph: Minimizing Total Dissatisfaction}},
   author        = {Chiarelli, Nina and Dallard, Clément and Darmann, Andreas and Lendl, Stefan and Milanič, Martin and Muršič, Peter and Pferschy, Ulrich},
   abstract      = {Allocating indivisible items among a set of agents is a frequently
@@ -564,7 +663,7 @@ graphs and cactus graphs.},
   month         = {05},
   day           = {15},
   issn          = {0028-3045},
-}18:T5aa,The Dial-a-Ride problem can contain various constraints for
+}1c:T5aa,The Dial-a-Ride problem can contain various constraints for
 pickup-delivery requests, such as time windows and ride time
 constraints. Given a tour as a sequence of pickups and deliveries,
 there exist polynomial time algorithms to find a schedule respecting
@@ -585,7 +684,7 @@ problem. Then we focus on instances with some specific structural
 properties and present two polynomial-time algorithms: one for the
 case where all the ride time constraints are bounded by a constant,
 and a second one for the case where all the pickups precede all the
-deliveries in the sequence of stops.19:T829,@article{CDP_TCS2023,
+deliveries in the sequence of stops.1d:T829,@article{CDP_TCS2023,
   title        = {{Impact of soft ride time constraints on the complexity of scheduling in Dial-A-Ride Problems}},
   author       = {Chlebíková, Janka and Dallard, Clément and Paulsen, Niklas},
   abstract     = {The Dial-a-Ride problem can contain various constraints for
@@ -620,7 +719,7 @@ deliveries in the sequence of stops.},
   volume       = {960},
   year         = {2023},
   month        = {06},
-}1a:T4ca,This paper studies the allocation of indivisible items to agents, when
+}1e:T4ca,This paper studies the allocation of indivisible items to agents, when
 each agent’s preferences are expressed by means of a directed acyclic
 graph. The vertices of each preference graph represent the subset of
 items approved of by the respective agent. An arc $(a,b)$ in such a
@@ -638,7 +737,7 @@ as stars, trees, paths, and matchings. We also analyze the
 parameterized complexity of the two problems with respect to various
 parameters related to the number of agents, the dissatisfaction
 threshold, the vertex degrees of the preference graphs, and the
-treewidth.1b:T7f2,@article{CDDLMMPP_DAM2023,
+treewidth.1f:T7f2,@article{CDDLMMPP_DAM2023,
   title         = {{Allocation of indivisible items with individual preference graphs}},
   author        = {Chiarelli, Nina and Dallard, Clément and Darmann, Andreas and Lendl, Stefan and Milanič, Martin and Muršič, Peter and Pferschy, Ulrich and Pivač, Nevena},
   abstract      = {This paper studies the allocation of indivisible items to agents, when
@@ -673,7 +772,7 @@ treewidth.},
   year          = {2023},
   primaryclass  = {cs.MA},
   month         = {07},
-}1c:T4d0,@article{DLMSZ_RIM2024,
+}20:T4d0,@article{DLMSZ_RIM2024,
   title         = {{Functionality of Box Intersection Graphs}},
   author        = {Dallard, Clément and Lozin, Vadim and Milanič, Martin and Štorgel, Kenny and Zamaraev, Viktor},
   abstract      = {Functionality is a graph complexity measure that extends a variety of
@@ -698,7 +797,7 @@ intersection graphs in $\mathbb {R}^2$.},
   month         = {02},
   url           = {https://doi.org/10.1007/s00025-023-02075-2},
   pages         = {48},
-}1d:T6a5,@inproceedings{CDM_ISAAC2022,
+}21:T6a5,@inproceedings{CDM_ISAAC2022,
   title          = {{On Constrained Intersection Representations of Graphs and Digraphs}},
   author         = {Cicalese, Ferdinando and Dallard, Clément and Milanič, Martin},
   abstract       = {We study the problem of determining minimal directed intersection
@@ -727,7 +826,7 @@ representations of graphs and digraphs.},
   year           = {2022},
   urn            = {urn:nbn:de:0030-drops-173239},
   annote         = {Keywords: Directed intersection representation, intersection number},
-}1e:T6f3,The independence number of a tree decomposition is the maximum of the
+}22:T6f3,The independence number of a tree decomposition is the maximum of the
 independence numbers of the subgraphs induced by its bags. The
 tree-independence number of a graph is the minimum independence number
 of a tree decomposition of it. Several NP-hard graph problems, like
@@ -753,7 +852,7 @@ is unavoidable for any approximation algorithm for the
 tree-independence number. Our second result is that the exact
 computation of the tree-independence number is para-NP-hard: We show
 that for every constant $k \ge 4$ it is NP-hard to decide if a given
-graph has the tree-independence number at most k.1f:Tb89,@inproceedings{DFGKM2024,
+graph has the tree-independence number at most k.23:Tb89,@inproceedings{DFGKM2024,
   title          = {{Computing Tree Decompositions with Small Independence Number}},
   author         = {Dallard, Clément and Fomin, Fedor V. and Golovach, Petr A. and Korhonen, Tuukka and Milanič, Martin},
   abstract       = {The independence number of a tree decomposition is the maximum of the
@@ -800,7 +899,7 @@ graph has the tree-independence number at most k.},
   year           = {2024},
   urn            = {urn:nbn:de:0030-drops-201945},
   annote         = {Keywords: tree-independence number, approximation, parameterized algorithms},
-}20:T97a,We continue the study of $(tw,\omega)$-bounded graph classes, that is,
+}24:T97a,We continue the study of $(tw,\omega)$-bounded graph classes, that is,
 hereditary graph classes in which the treewidth can only be large due
 to the presence of a large clique, with the goal of understanding the
 extent to which this property has useful algorithmic implications for
@@ -836,7 +935,7 @@ Set problem in an infinite family of graph classes, each of which
 properly contains the class of chordal graphs. In particular, these
 results apply to the class of $1$-perfectly orientable graphs,
 answering a question of Beisegel, Chudnovsky, Gurvich, Milanič, and
-Servatius from 2019.21:Tc21,@article{DMS_JCTB2024,
+Servatius from 2019.25:Tc21,@article{DMS_JCTB2024,
   title         = {{Treewidth versus clique number. III. Tree-independence number of graphs with a forbidden structure}},
   author        = {Dallard, Clément and Milanič, Martin and Štorgel, Kenny},
   abstract      = {We continue the study of $(tw,\omega)$-bounded graph classes, that is,
@@ -888,7 +987,7 @@ Servatius from 2019.},
   month         = {07},
   issn          = {0095-8956},
   url           = {https://doi.org/10.1016/j.jctb.2024.03.005},
-}22:T8e4,In 2020, we initiated a systematic study of graph classes in which the
+}26:T8e4,In 2020, we initiated a systematic study of graph classes in which the
 treewidth can only be large due to the presence of a large clique,
 which we call $(tw,\omega)$-bounded. The family of
 $(tw,\omega)$-bounded graph classes provides a unifying framework for
@@ -922,7 +1021,7 @@ problem can be solved in polynomial time. Applications of our general
 algorithmic result to specific graph classes are given in the third
 paper of the series [Dallard, Milanič, and Štorgel, Treewidth versus
 clique number. III. Tree-independence number of graphs with a
-forbidden structure, 2022].23:Tb71,@article{DMS_JCTB2024_1,
+forbidden structure, 2022].27:Tb71,@article{DMS_JCTB2024_1,
   title         = {{Treewidth versus clique number. II. Tree-independence number}},
   author        = {Dallard, Clément and Milanič, Martin and Štorgel, Kenny},
   abstract      = {In 2020, we initiated a systematic study of graph classes in which the
@@ -972,7 +1071,7 @@ forbidden structure, 2022].},
   year          = {2024},
   month         = {01},
   issn          = {0095-8956},
-}24:T5a0,For an integer $k\ge 2$, a $k$-community structure in an
+}28:T5a0,For an integer $k\ge 2$, a $k$-community structure in an
 undirected graph is a partition of its vertex set into $k$ sets called
 communities, each of size at least two, such that every
 vertex of the graph has proportionally at least as many neighbours in
@@ -993,7 +1092,7 @@ disconnected threshold graphs, containing exactly one isolated vertex,
 that does not admit any $2$-community structure. Finally, we present a
 new infinite family of connected graphs that may contain an even or an
 odd number of vertices without $2$-community structures, even if
-communities are allowed to have size one.25:T80e,@article{BDRS2024,
+communities are allowed to have size one.29:T80e,@article{BDRS2024,
   title         = {{Finding $k$-community structures in special graph classes}},
   author        = {Baghirova, Narmina and Dallard, Clément and Ries, Bernard and Schindl, David},
   abstract      = {For an integer $k\ge 2$, a \emph{$k$-community structure} in an
@@ -1029,7 +1128,7 @@ communities are allowed to have size one.},
   primaryclass  = {math.CO},
   month         = {12},
   url           = {https://doi.org/10.1016/j.dam.2024.07.033},
-}26:T65c,Treewidth is an important graph invariant, relevant for both
+}2a:T65c,Treewidth is an important graph invariant, relevant for both
 structural and algorithmic reasons. A necessary condition for a graph
 class to have bounded treewidth is the absence of large cliques. We
 study graph classes closed under taking induced subgraphs in which
@@ -1053,7 +1152,7 @@ related to list $k$-coloring and clique problems. In addition, we
 propose a question about the complexity of the maximum weight
 independent set problem in $({tw},\omega)$-bounded graph classes and
 prove that the problem is polynomial-time solvable in every class of
-graphs excluding a fixed star as an induced minor.27:T902,@article{DMS_SIDMA2021,
+graphs excluding a fixed star as an induced minor.2b:T902,@article{DMS_SIDMA2021,
   title         = {{Treewidth versus Clique Number. I. Graph Classes with a Forbidden Structure}},
   author        = {Dallard, Clément and Milanič, Martin and Štorgel, Kenny},
   abstract      = {Treewidth is an important graph invariant, relevant for both
@@ -1095,7 +1194,7 @@ graphs excluding a fixed star as an induced minor.},
   day           = {4},
   issn          = {0895-4801},
   url           = {https://doi.org/10.1137/20M1352119},
-}28:T755,A connected component of a vertex-coloured graph is said to be
+}2c:T755,A connected component of a vertex-coloured graph is said to be
 colourful if all its vertices have different colours. By extension, a
 graph is colourful if all its connected components are colourful.
 Given a vertex-coloured graph $G$ and an integer $p$, the Colourful
@@ -1122,7 +1221,7 @@ the maximum degree. We also show that Colourful Components is
 NP-complete on $5$-coloured planar graphs with maximum degree $4$ and
 on $12$-coloured planar graphs with maximum degree $3$. Our results
 answer two open questions of Bulteau et al. mentioned in [30th Annual
-Symposium on Combinatorial Pattern Matching, 2019].29:T9a7,@article{CD_TCS2021,
+Symposium on Combinatorial Pattern Matching, 2019].2d:T9a7,@article{CD_TCS2021,
   title         = {{Colourful components in k-caterpillars and planar graphs}},
   author        = {Chlebíková, Janka and Dallard, Clément},
   abstract      = {A connected component of a vertex-coloured graph is said to be
@@ -1165,7 +1264,7 @@ Symposium on Combinatorial Pattern Matching, 2019].},
   primaryclass  = {cs.DM},
   month         = {12},
   url           = {https://doi.org/10.1016/j.tcs.2021.09.040},
-}2a:T61b,@inproceedings{CDDLMMPP_ADT2021,
+}2e:T61b,@inproceedings{CDDLMMPP_ADT2021,
   title          = {{Allocating Indivisible Items with Minimum Dissatisfaction on Preference Graphs}},
   author         = {Chiarelli, Nina and Dallard, Clément and Darmann, Andreas and Lendl, Stefan and Milanič, Martin and Muršič, Peter and Pivač, Nevena and Pferschy, Ulrich},
   abstract       = {We consider the task of allocating indivisible items to agents, when
@@ -1191,7 +1290,7 @@ structures, such as trees, stars, paths, and matchings.},
   issn           = {0302-9743},
   isbn           = {978-3-030-87756-9},
   url            = {https://doi.org/10.1007/978-3-030-87756-9_16},
-}2b:T5da,@inproceedings{DKM_IWOCA2021,
+}2f:T5da,@inproceedings{DKM_IWOCA2021,
   title          = {{Vertex Cover at Distance on H-Free Graphs}},
   author         = {Dallard, Clément and Krbezlija, Mirza and Milanič, Martin},
   abstract       = {The question of characterizing graphs $H$ such that the Vertex Cover
@@ -1219,7 +1318,7 @@ NP-complete otherwise.},
   day            = {30},
   issn           = {0302-9743},
   url            = {https://doi.org/10.1007/978-3-030-79987-8_17},
-}2c:T89f,A moplex is a natural graph structure that arises when lifting Dirac's
+}30:T89f,A moplex is a natural graph structure that arises when lifting Dirac's
 classical theorem from chordal graphs to general graphs. The notion is
 known to be closely related to lexicographic searches in graphs as
 well as to asteroidal triples, and has been applied in several
@@ -1251,7 +1350,7 @@ contains a Hamiltonian path, generalising the same property of
 connected proper interval graphs. Furthermore, for graphs with a
 higher number of moplexes, we lift the previously known result that
 graphs without asteroidal triples have at most two moplexes to the
-more general setting of larger asteroidal sets.2d:Tb10,@article{DGHKM2024,
+more general setting of larger asteroidal sets.31:Tb10,@article{DGHKM2024,
   title         = {{Graphs with at most two moplexes}},
   author        = {Dallard, Clément and Ganian, Robert and Hatzel, Meike and Krnc, Matjaž and Milanič, Martin},
   abstract      = {A moplex is a natural graph structure that arises when lifting Dirac's
@@ -1300,7 +1399,7 @@ more general setting of larger asteroidal sets.},
   month         = {09},
   issn          = {0364-9024},
   url           = {https://doi.org/10.1002/jgt.23102},
-}2e:T86b,Moplexes are natural graph structures that arise when lifting Dirac's
+}32:T86b,Moplexes are natural graph structures that arise when lifting Dirac's
 classical theorem from chordal graphs to general graphs. The notion is
 known to be closely related to lexicographic searches in graphs as
 well as to asteroidal triples, and has been applied in several
@@ -1332,7 +1431,7 @@ previously known result that graphs without asteroidal triples have at
 most two moplexes to the more general setting of larger asteroidal
 sets. We also discuss sufficient conditions for the existence of
 Hamiltonian paths in $2$-moplex graphs as well as connections with
-avoidable vertices.2f:Tad6,@inproceedings{DGHKM_LATIN2021,
+avoidable vertices.33:Tad6,@inproceedings{DGHKM_LATIN2021,
   title          = {{Graphs with Two Moplexes}},
   author         = {Dallard, Clément and Ganian, Robert and Hatzel, Meike and Krnc, Matjaž and Milanič, Martin},
   abstract       = {Moplexes are natural graph structures that arise when lifting Dirac's
@@ -1377,7 +1476,7 @@ avoidable vertices.},
   issn           = {1877-0509},
   url            = {https://doi.org/10.1016/j.procs.2021.11.031},
   series         = {Procedia Computer Science},
-}30:T77b,In the Token Jumping problem we are given a graph $G = (V,E)$ and two
+}34:T77b,In the Token Jumping problem we are given a graph $G = (V,E)$ and two
 independent sets $S$ and $T$ of $G$, each of size $k \ge 1$. The goal
 is to determine whether there exists a sequence of $k$-sized
 independent sets in $G$, $\langle S_0, S_1, \ldots, S_\ell \rangle$,
@@ -1404,7 +1503,7 @@ admits a polynomial kernel on bipartite graphs of bounded degree. We
 believe both of these results to be of independent interest. We
 complement these positive results by showing that, for any constant $p
 \ge 4$, both problems are W[1]-hard on $\{C_4, \dots, C_p\}$-free
-graphs and Token Sliding remains W[1]-hard even on bipartite graphs.31:Ta39,@article{BBDLM_ALGORITHMICA2021,
+graphs and Token Sliding remains W[1]-hard even on bipartite graphs.35:Ta39,@article{BBDLM_ALGORITHMICA2021,
   title         = {{On Girth and the Parameterized Complexity of Token Sliding and Token Jumping}},
   author        = {Bartier, Valentin and Bousquet, Nicolas and Dallard, Clément and Lomer, Kyle and Mouawad, Amer E.},
   abstract      = {In the Token Jumping problem we are given a graph $G = (V,E)$ and two
@@ -1448,7 +1547,7 @@ graphs and Token Sliding remains W[1]-hard even on bipartite graphs.},
   archiveprefix = {arXiv},
   primaryclass  = {cs.CC},
   month         = {09},
-}32:T77a,In the Token Jumping problem we are given a graph $G = (V,E)$
+}36:T77a,In the Token Jumping problem we are given a graph $G = (V,E)$
 and two independent sets $S$ and $T$ of $G$, each of size $k \geq 1$.
 The goal is to determine whether there exists a sequence of $k$-sized
 independent sets in $G$, $\langle S_0, S_1, \ldots, S_\ell \rangle$,
@@ -1476,7 +1575,7 @@ polynomial kernel on bipartite graphs of bounded degree. We believe
 both of these results to be of independent interest. We complement
 these positive results by showing that, for any constant $p \geq 4$,
 both problems are W[1]-hard on $\{C_4, \dots, C_p\}$-free graphs and
-Token Sliding remains W[1]-hard even on bipartite graphs.33:Tc51,@inproceedings{BBDLM_ISAAC2020,
+Token Sliding remains W[1]-hard even on bipartite graphs.37:Tc51,@inproceedings{BBDLM_ISAAC2020,
   title          = {{On Girth and the Parameterized Complexity of Token Sliding and Token Jumping}},
   author         = {Bartier, Valentin and Bousquet, Nicolas and Dallard, Clément and Lomer, Kyle and Mouawad, Amer E},
   abstract       = {In the \textsc{Token Jumping} problem we are given a graph $G = (V,E)$
@@ -1524,7 +1623,7 @@ both problems are W[1]-hard on $\{C_4, \dots, C_p\}$-free graphs and
   volume         = {181},
   year           = {2020},
   address        = {Dagstuhl, Germany},
-}34:T432,Treewidth is an important graph invariant, relevant for both
+}38:T432,Treewidth is an important graph invariant, relevant for both
 structural and algorithmic reasons. A necessary condition for a graph
 class to have bounded treewidth is the absence of large cliques. We
 study graph classes in which this condition is also sufficient, which
@@ -1539,7 +1638,7 @@ for which the class of graphs excluding $H$ is $(\text {tw},\omega
 graphs is $(\text {tw},\omega )$-bounded, answering a question of
 Brešar, Hartinger, Kos, and Milanič from 2018. We also reveal some
 further algorithmic implications of $(\text {tw},\omega )$-boundedness
-related to list $k$-coloring and clique problems.35:T6c0,@inproceedings{DMS_WG2020,
+related to list $k$-coloring and clique problems.39:T6c0,@inproceedings{DMS_WG2020,
   title          = {{Treewidth Versus Clique Number in Graph Classes with a Forbidden Structure}},
   author         = {Dallard, Clément and Milanič, Martin and Štorgel, Kenny},
   abstract       = {Treewidth is an important graph invariant, relevant for both
@@ -1569,7 +1668,7 @@ related to list $k$-coloring and clique problems.},
   day            = {9},
   issn           = {0302-9743},
   url            = {https://doi.org/10.1007/978-3-030-60440-0_8},
-}36:T521,@article{BCD_IPL2020,
+}3a:T521,@article{BCD_IPL2020,
   title         = {{Graphs without a partition into two proportionally dense subgraphs}},
   author        = {Bazgan, Cristina and Chlebíková, Janka and Dallard, Clément},
   abstract      = {A \emph{proportionally dense subgraph} (PDS) is an induced subgraph of
@@ -1595,7 +1694,7 @@ Bazgan et al. [Algorithmica 80(6) (2018), 1890--1908].},
   primaryclass  = {cs.DM},
   month         = {03},
   numpages      = {5},
-}37:T5b6,@article{BCDP_DAM2019,
+}3b:T5b6,@article{BCDP_DAM2019,
   title         = {{Proportionally dense subgraph of maximum size: Complexity and approximation}},
   author        = {Bazgan, Cristina and Chlebíková, Janka and Dallard, Clément and Pontoizeau, Thomas},
   abstract      = {We define a proportionally dense subgraph (PDS) as an induced subgraph
@@ -1622,7 +1721,7 @@ an upper bound on the size of a PDS in cubic graphs.},
   archiveprefix = {arXiv},
   primaryclass  = {cs.CC},
   month         = {11},
-}38:T64c,A connected component of a vertex-coloured graph is said to be
+}3c:T64c,A connected component of a vertex-coloured graph is said to be
 colourful if all its vertices have different colours, and a graph is
 colourful if all its connected components are colourful. Given a
 vertex-coloured graph, the Colourful Components problem asks whether
@@ -1646,7 +1745,7 @@ problem is NP-complete on 5-coloured planar graphs with maximum degree
 4, and on 12-coloured planar graphs with maximum degree 3. Since the
 problem can be solved in polynomial-time on graphs with maximum degree
 2, the results are the best possible with regard to the maximum
-degree.39:T935,@inproceedings{CD_IWOCA2019,
+degree.3d:T935,@inproceedings{CD_IWOCA2019,
   title          = {{Towards a Complexity Dichotomy for Colourful Components Problems on k-caterpillars and Small-Degree Planar Graphs}},
   author         = {Chlebíková, Janka and Dallard, Clément},
   abstract       = {A connected component of a vertex-coloured graph is said to be
@@ -1687,7 +1786,7 @@ degree.},
   day            = {10},
   issn           = {0302-9743},
   isbn           = {978-3-030-25005-8},
-}3a:T69b,@inproceedings{CDP_CIAC2019,
+}3e:T69b,@inproceedings{CDP_CIAC2019,
   title          = {{Complexity of Scheduling for DARP with Soft Ride Times}},
   author         = {Chlebíková, Janka and Dallard, Clément and Paulsen, Niklas},
   abstract       = {The Dial-a-Ride problem may contain various constraints for
@@ -1718,7 +1817,7 @@ precede all the deliveries in the sequence of stops.},
   day            = {6},
   issn           = {0302-9743},
   isbn           = {978-3-030-17402-6},
-}3b:T539,@article{WCDG_ALGORITHMICA2018,
+}3f:T539,@article{WCDG_ALGORITHMICA2018,
   title        = {{Scaffolding Problems Revisited: Complexity, Approximation and Fixed Parameter Tractable Algorithms, and Some Special Cases}},
   author       = {Weller, Mathias and Chateau, Annie and Dallard, Clément and Giroudeau, Rodolphe},
   abstract     = {This paper is devoted to new results about the scaffolding problem, an
@@ -1742,7 +1841,7 @@ strong effect on solution weight.},
   volume       = {80},
   year         = {2018},
   month        = {06},
-}3c:T461,The Scaffolding problem in bioinformatics, aims to complete the contig
+}40:T461,The Scaffolding problem in bioinformatics, aims to complete the contig
 assembly process by determining the relative position and orientation
 of these contigs. Modeled as a combinatorial optimization problem in a
 graph named scaffold graph, this problem is $\mathcal {NP}$-hard and
@@ -1758,7 +1857,7 @@ measure, depending on the instance, guarantees a – non constant –
 ratio for the greedy algorithm on this instance. We prove that this
 measure is a fine upper bound on optimal score, we perform experiments
 on real instances and show that the greedy algorithm yields near from
-optimal solutions.3d:T759,@inproceedings{DWCG_COCOA2016,
+optimal solutions.41:T759,@inproceedings{DWCG_COCOA2016,
   title          = {{Instance Guaranteed Ratio on Greedy Heuristic for Genome Scaffolding}},
   author         = {Dallard, Clément and Weller, Mathias and Chateau, Annie and Giroudeau, Rodolphe},
   abstract       = {The Scaffolding problem in bioinformatics, aims to complete the contig
@@ -1791,7 +1890,7 @@ optimal solutions.},
   day            = {31},
   issn           = {0302-9743},
   isbn           = {978-3-319-48749-6},
-}0:{"buildId":"Pn2SuBXuk0nFXZXmqhG7H","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen","children":["$","$L2",null,{"publications":[{"key":"DPL2026","type":"misc","title":"Determining the Complexity of Chromatic Sum in Classes Defined by a Set of Forbidden Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Daniël Paulusma","lastName":"Paulusma"},{"name":"Erik Jan van Leeuwen","lastName":"van Leeuwen"}],"year":"2026","month":"06","day":"30","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2607.00263","eprint":"2607.00263","url":"https://doi.org/10.48550/arXiv.2607.00263","abstract":"$3","bibtex":"$4"},{"key":"B-SDLMZ2025","type":"misc","title":"Awesome graph parameters","authors":[{"name":"Kenny Bešter Štorgel","lastName":"Štorgel"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Vadim Lozin","lastName":"Lozin"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Viktor Zamaraev","lastName":"Zamaraev"}],"year":"2025","month":"11","day":"07","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2511.05285","eprint":"2511.05285","url":"https://doi.org/10.48550/arXiv.2511.05285","abstract":"$5","bibtex":"$6"},{"key":"DDHP2025","type":"misc","title":"Induced Minor Models. II. Sufficient conditions for polynomial-time detection of induced minors","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Anthony Perez","lastName":"Perez"}],"year":"2024","month":"12","day":"30","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2501.00161","eprint":"2501.00161","url":"https://doi.org/10.48550/arXiv.2501.00161","abstract":"$7","bibtex":"$8"},{"key":"CDDLMMP2025","type":"article","title":"Minimizing maximum dissatisfaction in the allocation of indivisible items under a common preference graph","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Ulrich Pferschy","lastName":"Pferschy"}],"year":"2025","month":"11","booktitle":"","shortbooktitle":"","journal":"Discrete Optimization","publisher":"","doi":"10.1016/j.disopt.2025.100913","eprint":"2312.01804","url":"https://doi.org/10.1016/j.disopt.2025.100913","abstract":"$9","bibtex":"$a"},{"key":"DFGKM2025","type":"article","title":"Computing Tree Decompositions with Small Independence Number","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Fedor V. Fomin","lastName":"Fomin"},{"name":"Petr A. Golovach","lastName":"Golovach"},{"name":"Tuukka Korhonen","lastName":"Korhonen"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2026","month":"01","day":"31","booktitle":"","shortbooktitle":"","journal":"ACM Transactions on Algorithms","publisher":"Association for Computing Machinery (ACM)","doi":"10.1145/3767730","eprint":"2207.09993","url":"https://doi.org/10.1145/3767730","abstract":"$b","bibtex":"$c"},{"key":"DMMY2025","type":"misc","title":"Layered tree-independence number and clique-based separators","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Andrea Munaro","lastName":"Munaro"},{"name":"Shizhou Yang","lastName":"Yang"}],"year":"2025","month":"06","day":"14","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2506.12424","eprint":"2506.12424","url":"https://doi.org/10.48550/arXiv.2506.12424","abstract":"$d","bibtex":"$e"},{"key":"CDM2025","type":"misc","title":"On constrained intersection representations of graphs and digraphs","authors":[{"name":"Ferdinando Cicalese","lastName":"Cicalese"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2025","month":"04","day":"25","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2504.18365","eprint":"2504.18365","url":"https://doi.org/10.48550/arXiv.2504.18365","abstract":"We study the problem of determining optimal directed intersection\nrepresentations of DAGs in a model introduced by Kostochka, Liu,\nMachado, and Milenkovic [ISIT2019]: vertices are assigned color sets\nso that there is an arc from a vertex $u$ to a vertex $v$ if and only\nif their color sets have nonempty intersection and $v$ gets assigned\nstrictly more colors than $u$, and the goal is to minimize the total\nnumber of colors. We show that the problem is polynomially solvable in\nthe class of triangle-free and Hamiltonian DAGs and also disclose the\nrelationship of this problem with several other models of intersection\nrepresentations of graphs and digraphs.","bibtex":"$f"},{"key":"BDDHMPT2025","type":"article","title":"Induced minor models. I. Structural properties and algorithmic consequences","authors":[{"name":"Nicolas Bousquet","lastName":"Bousquet"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Anthony Perez","lastName":"Perez"},{"name":"Nicolas Trotignon","lastName":"Trotignon"}],"year":"2026","month":"05","booktitle":"","shortbooktitle":"","journal":"Journal of Computer and System Sciences","publisher":"","doi":"10.1016/j.jcss.2025.103738","eprint":"2402.08332","url":"https://doi.org/10.1016/j.jcss.2025.103738","abstract":"$10","bibtex":"$11"},{"key":"DDHP2025_1","type":"inproceedings","title":"Sufficient Conditions for Polynomial-Time Detection of Induced Minors","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Anthony Perez","lastName":"Perez"}],"year":"2025","month":"02","day":"7","booktitle":"SOFSEM 2025: Theory and Practice of Computer Science","shortbooktitle":"SOFSEM","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-031-82670-2_15","eprint":"2501.00161","url":"https://doi.org/10.1007/978-3-031-82670-2_15","abstract":"The $H$-Induced Minor Containment problem ($H$-IMC) consists in\ndeciding if a fixed graph $H$ is an induced minor of a graph $G$ given\nas input, that is, whether $H$ can be obtained from $G$ by deleting\nvertices and contracting edges. Several graphs $H$ are known for which\n$H$-IMC is NP-complete, even when $H$ is a tree. In this paper, we\ninvestigate which conditions on $H$ and $G$ are sufficient so that the\nproblem becomes polynomial-time solvable. Our results identify three\ninfinite classes of graphs such that, if $H$ belongs to one of these\nclasses, then $H$-IMC can be solved in polynomial time. Moreover, we\nshow that if the input graph $G$ excludes long induced paths, then\n$H$-IMC is polynomial-time solvable for any fixed graph $H$. As a\nbyproduct of our results, this implies that $H$-IMC is polynomial-time\nsolvable for all graphs $H$ with at most 5 vertices, except for three\nopen cases.","bibtex":"$12"},{"key":"DKKMMSW2024","type":"misc","title":"Treewidth versus clique number. IV. Tree-independence number of graphs excluding an induced star","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Matjaž Krnc","lastName":"Krnc"},{"name":"O-joung Kwon","lastName":"Kwon"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Andrea Munaro","lastName":"Munaro"},{"name":"Kenny Štorgel","lastName":"Štorgel"},{"name":"Sebastian Wiederrecht","lastName":"Wiederrecht"}],"year":"2024","month":"02","day":"17","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2402.11222","eprint":"2402.11222","url":"https://doi.org/10.48550/arXiv.2402.11222","abstract":"$13","bibtex":"$14"},{"key":"DDHMPT_IWOCA2024","type":"inproceedings","title":"Detecting $K_{2,3}$ as an Induced Minor","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Anthony Perez","lastName":"Perez"},{"name":"Nicolas Trotignon","lastName":"Trotignon"}],"year":"2024","month":"06","day":"22","booktitle":"Combinatorial Algorithms","shortbooktitle":"IWOCA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-031-63021-7_12","url":"https://doi.org/10.1007/978-3-031-63021-7_12","abstract":"We consider a natural generalization of chordal graphs, in which every\nminimal separator induces a subgraph with independence number at most\n2. Such graphs can be equivalently defined as graphs that do not\ncontain the complete bipartite graph $K_{2,3}$ as an induced minor,\nthat is, graphs from which $K_{2,3}$ cannot be obtained by a sequence\nof edge contractions and vertex deletions. We develop a\npolynomial-time algorithm for recognizing these graphs. Our algorithm\nrelies on a characterization of $K_{2,3}$-induced minor-free graphs in\nterms of excluding particular induced subgraphs, called Truemper\nconfigurations.","bibtex":"$15"},{"key":"CDDLMMP2024","type":"article","title":"Allocation of Indivisible Items With a Common Preference Graph: Minimizing Total Dissatisfaction","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Ulrich Pferschy","lastName":"Pferschy"}],"year":"2026","month":"05","day":"15","booktitle":"","shortbooktitle":"","journal":"Networks","publisher":"","doi":"10.1002/net.70040","eprint":"2402.00921","url":"https://doi.org/10.1002/net.70040","abstract":"$16","bibtex":"$17"},{"key":"CDP_TCS2023","type":"article","title":"Impact of soft ride time constraints on the complexity of scheduling in Dial-A-Ride Problems","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Niklas Paulsen","lastName":"Paulsen"}],"year":"2023","month":"06","booktitle":"","shortbooktitle":"","journal":"Theoretical Computer Science","publisher":"","doi":"10.1016/j.tcs.2023.113923","url":"https://doi.org/10.1016/j.tcs.2023.113923","abstract":"$18","bibtex":"$19"},{"key":"CDDLMMPP_DAM2023","type":"article","title":"Allocation of indivisible items with individual preference graphs","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Ulrich Pferschy","lastName":"Pferschy"},{"name":"Nevena Pivač","lastName":"Pivač"}],"year":"2023","month":"07","booktitle":"","shortbooktitle":"","journal":"Discrete Applied Mathematics","publisher":"","doi":"10.1016/j.dam.2023.02.010","eprint":"2202.04465","url":"https://doi.org/10.1016/j.dam.2023.02.010","abstract":"$1a","bibtex":"$1b"},{"key":"DLMSZ_RIM2024","type":"article","title":"Functionality of Box Intersection Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Vadim Lozin","lastName":"Lozin"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"},{"name":"Viktor Zamaraev","lastName":"Zamaraev"}],"year":"2024","month":"02","booktitle":"","shortbooktitle":"","journal":"Results in Mathematics","publisher":"","doi":"10.1007/s00025-023-02075-2","eprint":"2301.09493","url":"https://doi.org/10.1007/s00025-023-02075-2","abstract":"Functionality is a graph complexity measure that extends a variety of\nparameters, such as vertex degree, degeneracy, clique-width, or\ntwin-width. In the present paper, we show that functionality is\nbounded for box intersection graphs in $\\mathbb {R}^1$, i.e. for\ninterval graphs, and unbounded for box intersection graphs in $\\mathbb\n{R}^3$. We also study a parameter known as symmetric difference, which\nis intermediate between twin-width and functionality, and show that\nthis parameter is unbounded both for interval graphs and for unit box\nintersection graphs in $\\mathbb {R}^2$.","bibtex":"$1c"},{"key":"CDM_ISAAC2022","type":"inproceedings","title":"On Constrained Intersection Representations of Graphs and Digraphs","authors":[{"name":"Ferdinando Cicalese","lastName":"Cicalese"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2022","month":"12","booktitle":"33rd International Symposium on Algorithms and Computation","shortbooktitle":"ISAAC","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ISAAC.2022.38","url":"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2022.38","abstract":"We study the problem of determining minimal directed intersection\nrepresentations of DAGs in a model introduced by [Kostochka, Liu,\nMachado, and Milenkovic, ISIT2019]: vertices are assigned color sets,\ntwo vertices are connected by an arc if and only if they share at\nleast one color and the tail vertex has a strictly smaller color set\nthan the head, and the goal is to minimize the total number of colors.\nWe show that the problem is polynomially solvable in the class of\ntriangle-free and Hamiltonian DAGs and also disclose the relationship\nof this problem with several other models of intersection\nrepresentations of graphs and digraphs.","bibtex":"$1d"},{"key":"DFKMV2023","type":"misc","title":"On minimally tough chordal graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Blas Fernández","lastName":"Fernández"},{"name":"Gyula Y. Katona","lastName":"Katona"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kitti Varga","lastName":"Varga"}],"year":"2022","month":"10","day":"01","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2210.00383","eprint":"2210.00383","url":"https://doi.org/10.48550/arXiv.2210.00383","abstract":"Katona and Varga showed that for any rational number $t \\in (1/2,1]$,\nno chordal graph is minimally $t$-tough, while Katona and Khan\ncharacterized all minimally $t$-tough, chordal graphs with $t \\le\n1/2$. We conjecture that no chordal graph is minimally $t$-tough for\nany $t>1$ and prove several results supporting the conjecture. In\nparticular, we show that for any $t>1/2$, no strongly chordal graph is\nminimally $t$-tough%, no split graph is minimally $t$-tough, and no\nchordal graph with a universal vertex is minimally $t$-tough.","bibtex":"@misc{DFKMV2023,\n  title         = {{On minimally tough chordal graphs}},\n  author        = {Dallard, Clément and Fernández, Blas and Katona, Gyula Y. and Milanič, Martin and Varga, Kitti},\n  abstract      = {Katona and Varga showed that for any rational number $t \\in (1/2,1]$,\nno chordal graph is minimally $t$-tough, while Katona and Khan\ncharacterized all minimally $t$-tough, chordal graphs with $t \\le\n1/2$. We conjecture that no chordal graph is minimally $t$-tough for\nany $t>1$ and prove several results supporting the conjecture. In\nparticular, we show that for any $t>1/2$, no strongly chordal graph is\nminimally $t$-tough%, no split graph is minimally $t$-tough, and no\nchordal graph with a universal vertex is minimally $t$-tough.},\n  archiveprefix = {arXiv},\n  eprint        = {2210.00383},\n  month         = {10},\n  year          = {2022},\n  doi           = {10.48550/arXiv.2210.00383},\n  primaryclass  = {math.CO},\n  day           = {01},\n  url           = {https://doi.org/10.48550/arXiv.2210.00383},\n}"},{"key":"DFGKM2024","type":"inproceedings","title":"Computing Tree Decompositions with Small Independence Number","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Fedor V. Fomin","lastName":"Fomin"},{"name":"Petr A. Golovach","lastName":"Golovach"},{"name":"Tuukka Korhonen","lastName":"Korhonen"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2024","month":"07","day":"02","booktitle":"51st International Colloquium on Automata, Languages, and Programming","shortbooktitle":"ICALP","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ICALP.2024.51","url":"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2024.51","abstract":"$1e","bibtex":"$1f"},{"key":"DMS_JCTB2024","type":"article","title":"Treewidth versus clique number. III. Tree-independence number of graphs with a forbidden structure","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2024","month":"07","booktitle":"","shortbooktitle":"","journal":"Journal of Combinatorial Theory, Series B","publisher":"","doi":"10.1016/j.jctb.2024.03.005","eprint":"2206.15092","url":"https://doi.org/10.1016/j.jctb.2024.03.005","abstract":"$20","bibtex":"$21"},{"key":"DMS_JCTB2024_1","type":"article","title":"Treewidth versus clique number. II. Tree-independence number","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2024","month":"01","booktitle":"","shortbooktitle":"","journal":"Journal of Combinatorial Theory, Series B","publisher":"","doi":"10.1016/j.jctb.2023.10.006","eprint":"2111.04543","url":"https://doi.org/10.1016/j.jctb.2023.10.006","abstract":"$22","bibtex":"$23"},{"key":"BDRS2024","type":"article","title":"Finding $k$-community structures in special graph classes","authors":[{"name":"Narmina Baghirova","lastName":"Baghirova"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Bernard Ries","lastName":"Ries"},{"name":"David Schindl","lastName":"Schindl"}],"year":"2024","month":"12","booktitle":"","shortbooktitle":"","journal":"Discrete Applied Mathematics","publisher":"","doi":"10.1016/j.dam.2024.07.033","eprint":"2206.14738","url":"https://doi.org/10.1016/j.dam.2024.07.033","abstract":"$24","bibtex":"$25"},{"key":"DMS_SIDMA2021","type":"article","title":"Treewidth versus Clique Number. I. Graph Classes with a Forbidden Structure","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2021","month":"11","day":"4","booktitle":"","shortbooktitle":"","journal":"SIAM Journal on Discrete Mathematics","publisher":"","doi":"10.1137/20M1352119","eprint":"2006.06067","url":"https://doi.org/10.1137/20M1352119","abstract":"$26","bibtex":"$27"},{"key":"CD_TCS2021","type":"article","title":"Colourful components in k-caterpillars and planar graphs","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"}],"year":"2021","month":"12","booktitle":"","shortbooktitle":"","journal":"Theoretical Computer Science","publisher":"","doi":"10.1016/j.tcs.2021.09.040","eprint":"1902.11191","url":"https://doi.org/10.1016/j.tcs.2021.09.040","abstract":"$28","bibtex":"$29"},{"key":"CDDLMMPP_ADT2021","type":"inproceedings","title":"Allocating Indivisible Items with Minimum Dissatisfaction on Preference Graphs","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Nevena Pivač","lastName":"Pivač"},{"name":"Ulrich Pferschy","lastName":"Pferschy"}],"year":"2021","month":"10","day":"27","booktitle":"Algorithmic Decision Theory","shortbooktitle":"ADT","journal":"","publisher":"","doi":"10.1007/978-3-030-87756-9_16","url":"https://doi.org/10.1007/978-3-030-87756-9_16","abstract":"We consider the task of allocating indivisible items to agents, when\neach agent’s preferences are captured by means of a directed acyclic\ngraph. The vertices of such a graph represent items and an arc ($a$,\n$b$) means that the respective agent prefers item $a$ over item $b$.\nThe dissatisfaction of an agent is measured by the number of\nnon-assigned items which are desired by the agent and for which no\nmore preferred item is given to the agent. The aim is to allocate the\nitems to the agents in a way that minimizes (i) the total\ndissatisfaction over all agents, or (ii) the maximum dissatisfaction\namong the agents. For both problems we study the status of\ncomputational complexity and obtain NP-hardness results as well as\npolynomial algorithms with respect to different underlying graph\nstructures, such as trees, stars, paths, and matchings.","bibtex":"$2a"},{"key":"DKM_IWOCA2021","type":"inproceedings","title":"Vertex Cover at Distance on H-Free Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Mirza Krbezlija","lastName":"Krbezlija"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2021","month":"06","day":"30","booktitle":"Combinatorial Algorithms","shortbooktitle":"IWOCA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-79987-8_17","url":"https://doi.org/10.1007/978-3-030-79987-8_17","abstract":"The question of characterizing graphs $H$ such that the Vertex Cover\nproblem is solvable in polynomial time in the class of $H$-free graphs\nis notoriously difficult and still widely open. We completely solve\nthe corresponding question for a distance-based generalization of\nvertex cover called distance-$k$ vertex cover, for any positive\ninteger $k$. In this problem the task is to determine, given a graph\n$G$ and an integer $\\ell$, whether $G$ contains a set of at most\n$\\ell$ vertices such that each edge of $G$ is at distance at most $k$\nfrom a vertex in the set. We show that for all $k \\ge 1$ and all\ngraphs $H$, the distance-$k$ vertex cover problem is solvable in\npolynomial time in the class of $H$-free graphs if $H$ is an induced\nsubgraph of $P_{2k+2} + sP_{\\max \\{k,2\\}}$ for some $s \\ge 0$, and\nNP-complete otherwise.","bibtex":"$2b"},{"key":"DGHKM2024","type":"article","title":"Graphs with at most two moplexes","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Robert Ganian","lastName":"Ganian"},{"name":"Meike Hatzel","lastName":"Hatzel"},{"name":"Matjaž Krnc","lastName":"Krnc"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2024","month":"09","booktitle":"","shortbooktitle":"","journal":"Journal of Graph Theory","publisher":"Wiley","doi":"10.1002/jgt.23102","eprint":"2106.10049","url":"https://doi.org/10.1002/jgt.23102","abstract":"$2c","bibtex":"$2d"},{"key":"DGHKM_LATIN2021","type":"inproceedings","title":"Graphs with Two Moplexes","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Robert Ganian","lastName":"Ganian"},{"name":"Meike Hatzel","lastName":"Hatzel"},{"name":"Matjaž Krnc","lastName":"Krnc"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2021","booktitle":"XI Latin and American Algorithms, Graphs and Optimization Symposium","shortbooktitle":"LAGOS","journal":"","publisher":"","doi":"10.1016/j.procs.2021.11.031","url":"https://doi.org/10.1016/j.procs.2021.11.031","abstract":"$2e","bibtex":"$2f"},{"key":"BBDLM_ALGORITHMICA2021","type":"article","title":"On Girth and the Parameterized Complexity of Token Sliding and Token Jumping","authors":[{"name":"Valentin Bartier","lastName":"Bartier"},{"name":"Nicolas Bousquet","lastName":"Bousquet"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Kyle Lomer","lastName":"Lomer"},{"name":"Amer E. Mouawad","lastName":"Mouawad"}],"year":"2021","month":"09","booktitle":"","shortbooktitle":"","journal":"Algorithmica","publisher":"","doi":"10.1007/s00453-021-00848-1","eprint":"2007.01673","url":"https://doi.org/10.1007/s00453-021-00848-1","abstract":"$30","bibtex":"$31"},{"key":"BBDLM_ISAAC2020","type":"inproceedings","title":"On Girth and the Parameterized Complexity of Token Sliding and Token Jumping","authors":[{"name":"Valentin Bartier","lastName":"Bartier"},{"name":"Nicolas Bousquet","lastName":"Bousquet"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Kyle Lomer","lastName":"Lomer"},{"name":"Amer E Mouawad","lastName":"Mouawad"}],"year":"2020","month":"12","booktitle":"31st International Symposium on Algorithms and Computation","shortbooktitle":"ISAAC","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ISAAC.2020.44","url":"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2020.44","abstract":"$32","bibtex":"$33"},{"key":"DMS_WG2020","type":"inproceedings","title":"Treewidth Versus Clique Number in Graph Classes with a Forbidden Structure","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2020","month":"10","day":"9","booktitle":"Graph-Theoretic Concepts in Computer Science","shortbooktitle":"WG","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-60440-0_8","url":"https://doi.org/10.1007/978-3-030-60440-0_8","abstract":"$34","bibtex":"$35"},{"key":"BCD_IPL2020","type":"article","title":"Graphs without a partition into two proportionally dense subgraphs","authors":[{"name":"Cristina Bazgan","lastName":"Bazgan"},{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"}],"year":"2020","month":"03","booktitle":"","shortbooktitle":"","journal":"Information Processing Letters","publisher":"","doi":"10.1016/j.ipl.2019.105877","eprint":"1806.10963","url":"https://doi.org/10.1016/j.ipl.2019.105877","abstract":"A proportionally dense subgraph (PDS) is an induced subgraph of\na graph such that each vertex in the PDS is adjacent to proportionally\nas many vertices in the subgraph as in the rest of the graph. In this\npaper, we study a partition of a graph into two proportionally dense\nsubgraphs, namely a $2$-PDS partition, with and without\nadditional constraint of connectivity of the subgraphs. We present two\ninfinite classes of graphs: one with graphs without a $2$-PDS\npartition, and another with graphs that only admit a disconnected\n$2$-PDS partition. These results answer some questions proposed by\nBazgan et al. [Algorithmica 80(6) (2018), 1890–1908].","bibtex":"$36"},{"key":"BCDP_DAM2019","type":"article","title":"Proportionally dense subgraph of maximum size: Complexity and approximation","authors":[{"name":"Cristina Bazgan","lastName":"Bazgan"},{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Thomas Pontoizeau","lastName":"Pontoizeau"}],"year":"2019","month":"11","booktitle":"","shortbooktitle":"","journal":"Discrete Applied Mathematics","publisher":"","doi":"10.1016/j.dam.2019.07.010","eprint":"1903.06579","url":"https://doi.org/10.1016/j.dam.2019.07.010","abstract":"We define a proportionally dense subgraph (PDS) as an induced subgraph\nof a graph with the property that each vertex in the PDS is adjacent\nto proportionally as many vertices in the subgraph as in the graph. We\nprove that the problem of finding a PDS of maximum size is APX-hard on\nsplit graphs, and NP-hard on bipartite graphs. We also show that\ndeciding if a PDS is inclusion-wise maximal is co-NP-complete on\nbipartite graphs. Nevertheless, we present a simple polynomial-time\n$(2-\\frac{2}{\\Delta+1})$-approximation algorithm for the problem,\nwhere $\\Delta$ is the maximum degree of the graph. Finally, we show\nthat all Hamiltonian cubic graphs with $n$ vertices (except two) have\na PDS of size $\\lfloor \\frac{2n+1}{3} \\rfloor$, which we prove to be\nan upper bound on the size of a PDS in cubic graphs.","bibtex":"$37"},{"key":"CD_IWOCA2019","type":"inproceedings","title":"Towards a Complexity Dichotomy for Colourful Components Problems on k-caterpillars and Small-Degree Planar Graphs","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"}],"year":"2019","month":"07","day":"10","booktitle":"Combinatorial Algorithms","shortbooktitle":"IWOCA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-25005-8_12","url":"https://doi.org/10.1007/978-3-030-25005-8_12","abstract":"$38","bibtex":"$39"},{"key":"CDP_CIAC2019","type":"inproceedings","title":"Complexity of Scheduling for DARP with Soft Ride Times","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Niklas Paulsen","lastName":"Paulsen"}],"year":"2019","month":"04","day":"6","booktitle":"Algorithms and Complexity","shortbooktitle":"CIAC","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-17402-6_13","url":"https://doi.org/10.1007/978-3-030-17402-6_13","abstract":"The Dial-a-Ride problem may contain various constraints for\npickup-delivery requests, such as time windows and ride time\nconstraints. For a tour, given as a sequence of pickup and delivery\nstops, there exist polynomial time algorithms to find a schedule\nrespecting these constraints, provided that there exists one. However,\nif no feasible schedule exists, the natural question is to find a\nschedule minimising constraint violations. We model a generic\nfixed-sequence scheduling problem, allowing lateness and ride time\nviolations with linear penalty functions and prove its APX-hardness.\nWe also present an approach leading to a polynomial time algorithm if\nonly the time window constraints can be violated (by late visits).\nThen, we show that the problem can be solved in polynomial time if all\nthe ride time constraints are bounded by a constant. Lastly, we give a\npolynomial time algorithm for the instances where all the pickups\nprecede all the deliveries in the sequence of stops.","bibtex":"$3a"},{"key":"WCDG_ALGORITHMICA2018","type":"article","title":"Scaffolding Problems Revisited: Complexity, Approximation and Fixed Parameter Tractable Algorithms, and Some Special Cases","authors":[{"name":"Mathias Weller","lastName":"Weller"},{"name":"Annie Chateau","lastName":"Chateau"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Rodolphe Giroudeau","lastName":"Giroudeau"}],"year":"2018","month":"06","booktitle":"","shortbooktitle":"","journal":"Algorithmica","publisher":"","doi":"10.1007/s00453-018-0405-x","url":"https://doi.org/10.1007/s00453-018-0405-x","abstract":"This paper is devoted to new results about the scaffolding problem, an\nintegral problem of genome inference in bioinformatics. The problem\nconsists in finding a collection of disjoint cycles and paths covering\na particular graph called the “scaffold graph”. We examine the\ndifficulty and the approximability of the scaffolding problem in\nspecial classes of graphs, either close to trees, or very dense. We\npropose negative and positive results, exploring the frontier between\ndifficulty and tractability of computing and/or approximating a\nsolution to the problem. Also, we explore a new direction through\nrelated problems consisting in finding a family of edges having a\nstrong effect on solution weight.","bibtex":"$3b"},{"key":"DWCG_COCOA2016","type":"inproceedings","title":"Instance Guaranteed Ratio on Greedy Heuristic for Genome Scaffolding","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Mathias Weller","lastName":"Weller"},{"name":"Annie Chateau","lastName":"Chateau"},{"name":"Rodolphe Giroudeau","lastName":"Giroudeau"}],"year":"2016","month":"10","day":"31","booktitle":"Combinatorial Optimization and Applications","shortbooktitle":"COCOA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-319-48749-6_22","url":"https://doi.org/10.1007/978-3-319-48749-6_22","abstract":"$3c","bibtex":"$3d"}]}]}],["$L3e"],"$L3f"]}],"loading":null,"isPartial":false}
-3e:["$","script","script-0",{"src":"/_next/static/chunks/d026181ac5beee1c.js","async":true}]
-3f:["$","$L40",null,{"children":["$","$41",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]
-42:null
+}0:{"buildId":"WzjOTnb2whQhJJcMMwQti","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen","children":["$","$L2",null,{"publications":[{"key":"DS_ISAAC2026","type":"inproceedings","title":"The Structure of Gem-Induced-Minor-Free Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Cindy Schnyder","lastName":"Schnyder"}],"year":"2026","month":"12","day":"02","booktitle":"37th International Symposium on Algorithms and Computation","shortbooktitle":"ISAAC","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ISAAC.2026.26","url":"https://doi.org/10.4230/LIPIcs.ISAAC.2026.26","abstract":"$3","bibtex":"$4"},{"key":"DGM2026","type":"misc","title":"Treewidth versus Hadwiger number: Graph classes with dominated balanced separators are quasi-linearly treewidth-Hadwiger bounded","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"J. Pascal Gollin","lastName":"Gollin"},{"name":"Andrea Munaro","lastName":"Munaro"}],"year":"2026","month":"11","day":"10","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2611.14070","eprint":"2611.14070","url":"https://doi.org/10.48550/arXiv.2611.14070","abstract":"$5","bibtex":"$6"},{"key":"DPL2026","type":"misc","title":"Determining the Complexity of Chromatic Sum in Classes Defined by a Set of Forbidden Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Daniël Paulusma","lastName":"Paulusma"},{"name":"Erik Jan van Leeuwen","lastName":"van Leeuwen"}],"year":"2026","month":"06","day":"30","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2607.00263","eprint":"2607.00263","url":"https://doi.org/10.48550/arXiv.2607.00263","abstract":"$7","bibtex":"$8"},{"key":"B-SDLMZ2025","type":"misc","title":"Awesome graph parameters","authors":[{"name":"Kenny Bešter Štorgel","lastName":"Štorgel"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Vadim Lozin","lastName":"Lozin"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Viktor Zamaraev","lastName":"Zamaraev"}],"year":"2025","month":"11","day":"07","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2511.05285","eprint":"2511.05285","url":"https://doi.org/10.48550/arXiv.2511.05285","abstract":"$9","bibtex":"$a"},{"key":"DDHP2025","type":"misc","title":"Induced Minor Models. II. Sufficient conditions for polynomial-time detection of induced minors","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Anthony Perez","lastName":"Perez"}],"year":"2024","month":"12","day":"30","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2501.00161","eprint":"2501.00161","url":"https://doi.org/10.48550/arXiv.2501.00161","abstract":"$b","bibtex":"$c"},{"key":"CDDLMMP2025","type":"article","title":"Minimizing maximum dissatisfaction in the allocation of indivisible items under a common preference graph","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Ulrich Pferschy","lastName":"Pferschy"}],"year":"2025","month":"11","booktitle":"","shortbooktitle":"","journal":"Discrete Optimization","publisher":"","doi":"10.1016/j.disopt.2025.100913","eprint":"2312.01804","url":"https://doi.org/10.1016/j.disopt.2025.100913","abstract":"$d","bibtex":"$e"},{"key":"DFGKM2025","type":"article","title":"Computing Tree Decompositions with Small Independence Number","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Fedor V. Fomin","lastName":"Fomin"},{"name":"Petr A. Golovach","lastName":"Golovach"},{"name":"Tuukka Korhonen","lastName":"Korhonen"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2026","month":"01","day":"31","booktitle":"","shortbooktitle":"","journal":"ACM Transactions on Algorithms","publisher":"Association for Computing Machinery (ACM)","doi":"10.1145/3767730","eprint":"2207.09993","url":"https://doi.org/10.1145/3767730","abstract":"$f","bibtex":"$10"},{"key":"DMMY2025","type":"misc","title":"Layered tree-independence number and clique-based separators","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Andrea Munaro","lastName":"Munaro"},{"name":"Shizhou Yang","lastName":"Yang"}],"year":"2025","month":"06","day":"14","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2506.12424","eprint":"2506.12424","url":"https://doi.org/10.48550/arXiv.2506.12424","abstract":"$11","bibtex":"$12"},{"key":"CDM2025","type":"misc","title":"On constrained intersection representations of graphs and digraphs","authors":[{"name":"Ferdinando Cicalese","lastName":"Cicalese"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2025","month":"04","day":"25","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2504.18365","eprint":"2504.18365","url":"https://doi.org/10.48550/arXiv.2504.18365","abstract":"We study the problem of determining optimal directed intersection\nrepresentations of DAGs in a model introduced by Kostochka, Liu,\nMachado, and Milenkovic [ISIT2019]: vertices are assigned color sets\nso that there is an arc from a vertex $u$ to a vertex $v$ if and only\nif their color sets have nonempty intersection and $v$ gets assigned\nstrictly more colors than $u$, and the goal is to minimize the total\nnumber of colors. We show that the problem is polynomially solvable in\nthe class of triangle-free and Hamiltonian DAGs and also disclose the\nrelationship of this problem with several other models of intersection\nrepresentations of graphs and digraphs.","bibtex":"$13"},{"key":"BDDHMPT2025","type":"article","title":"Induced minor models. I. Structural properties and algorithmic consequences","authors":[{"name":"Nicolas Bousquet","lastName":"Bousquet"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Anthony Perez","lastName":"Perez"},{"name":"Nicolas Trotignon","lastName":"Trotignon"}],"year":"2026","month":"05","booktitle":"","shortbooktitle":"","journal":"Journal of Computer and System Sciences","publisher":"","doi":"10.1016/j.jcss.2025.103738","eprint":"2402.08332","url":"https://doi.org/10.1016/j.jcss.2025.103738","abstract":"$14","bibtex":"$15"},{"key":"DDHP2025_1","type":"inproceedings","title":"Sufficient Conditions for Polynomial-Time Detection of Induced Minors","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Anthony Perez","lastName":"Perez"}],"year":"2025","month":"02","day":"7","booktitle":"SOFSEM 2025: Theory and Practice of Computer Science","shortbooktitle":"SOFSEM","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-031-82670-2_15","eprint":"2501.00161","url":"https://doi.org/10.1007/978-3-031-82670-2_15","abstract":"The $H$-Induced Minor Containment problem ($H$-IMC) consists in\ndeciding if a fixed graph $H$ is an induced minor of a graph $G$ given\nas input, that is, whether $H$ can be obtained from $G$ by deleting\nvertices and contracting edges. Several graphs $H$ are known for which\n$H$-IMC is NP-complete, even when $H$ is a tree. In this paper, we\ninvestigate which conditions on $H$ and $G$ are sufficient so that the\nproblem becomes polynomial-time solvable. Our results identify three\ninfinite classes of graphs such that, if $H$ belongs to one of these\nclasses, then $H$-IMC can be solved in polynomial time. Moreover, we\nshow that if the input graph $G$ excludes long induced paths, then\n$H$-IMC is polynomial-time solvable for any fixed graph $H$. As a\nbyproduct of our results, this implies that $H$-IMC is polynomial-time\nsolvable for all graphs $H$ with at most 5 vertices, except for three\nopen cases.","bibtex":"$16"},{"key":"DKKMMSW2024","type":"misc","title":"Treewidth versus clique number. IV. Tree-independence number of graphs excluding an induced star","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Matjaž Krnc","lastName":"Krnc"},{"name":"O-joung Kwon","lastName":"Kwon"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Andrea Munaro","lastName":"Munaro"},{"name":"Kenny Štorgel","lastName":"Štorgel"},{"name":"Sebastian Wiederrecht","lastName":"Wiederrecht"}],"year":"2024","month":"02","day":"17","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2402.11222","eprint":"2402.11222","url":"https://doi.org/10.48550/arXiv.2402.11222","abstract":"$17","bibtex":"$18"},{"key":"DDHMPT_IWOCA2024","type":"inproceedings","title":"Detecting $K_{2,3}$ as an Induced Minor","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Maël Dumas","lastName":"Dumas"},{"name":"Claire Hilaire","lastName":"Hilaire"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Anthony Perez","lastName":"Perez"},{"name":"Nicolas Trotignon","lastName":"Trotignon"}],"year":"2024","month":"06","day":"22","booktitle":"Combinatorial Algorithms","shortbooktitle":"IWOCA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-031-63021-7_12","url":"https://doi.org/10.1007/978-3-031-63021-7_12","abstract":"We consider a natural generalization of chordal graphs, in which every\nminimal separator induces a subgraph with independence number at most\n2. Such graphs can be equivalently defined as graphs that do not\ncontain the complete bipartite graph $K_{2,3}$ as an induced minor,\nthat is, graphs from which $K_{2,3}$ cannot be obtained by a sequence\nof edge contractions and vertex deletions. We develop a\npolynomial-time algorithm for recognizing these graphs. Our algorithm\nrelies on a characterization of $K_{2,3}$-induced minor-free graphs in\nterms of excluding particular induced subgraphs, called Truemper\nconfigurations.","bibtex":"$19"},{"key":"CDDLMMP2024","type":"article","title":"Allocation of Indivisible Items With a Common Preference Graph: Minimizing Total Dissatisfaction","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Ulrich Pferschy","lastName":"Pferschy"}],"year":"2026","month":"05","day":"15","booktitle":"","shortbooktitle":"","journal":"Networks","publisher":"","doi":"10.1002/net.70040","eprint":"2402.00921","url":"https://doi.org/10.1002/net.70040","abstract":"$1a","bibtex":"$1b"},{"key":"CDP_TCS2023","type":"article","title":"Impact of soft ride time constraints on the complexity of scheduling in Dial-A-Ride Problems","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Niklas Paulsen","lastName":"Paulsen"}],"year":"2023","month":"06","booktitle":"","shortbooktitle":"","journal":"Theoretical Computer Science","publisher":"","doi":"10.1016/j.tcs.2023.113923","url":"https://doi.org/10.1016/j.tcs.2023.113923","abstract":"$1c","bibtex":"$1d"},{"key":"CDDLMMPP_DAM2023","type":"article","title":"Allocation of indivisible items with individual preference graphs","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Ulrich Pferschy","lastName":"Pferschy"},{"name":"Nevena Pivač","lastName":"Pivač"}],"year":"2023","month":"07","booktitle":"","shortbooktitle":"","journal":"Discrete Applied Mathematics","publisher":"","doi":"10.1016/j.dam.2023.02.010","eprint":"2202.04465","url":"https://doi.org/10.1016/j.dam.2023.02.010","abstract":"$1e","bibtex":"$1f"},{"key":"DLMSZ_RIM2024","type":"article","title":"Functionality of Box Intersection Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Vadim Lozin","lastName":"Lozin"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"},{"name":"Viktor Zamaraev","lastName":"Zamaraev"}],"year":"2024","month":"02","booktitle":"","shortbooktitle":"","journal":"Results in Mathematics","publisher":"","doi":"10.1007/s00025-023-02075-2","eprint":"2301.09493","url":"https://doi.org/10.1007/s00025-023-02075-2","abstract":"Functionality is a graph complexity measure that extends a variety of\nparameters, such as vertex degree, degeneracy, clique-width, or\ntwin-width. In the present paper, we show that functionality is\nbounded for box intersection graphs in $\\mathbb {R}^1$, i.e. for\ninterval graphs, and unbounded for box intersection graphs in $\\mathbb\n{R}^3$. We also study a parameter known as symmetric difference, which\nis intermediate between twin-width and functionality, and show that\nthis parameter is unbounded both for interval graphs and for unit box\nintersection graphs in $\\mathbb {R}^2$.","bibtex":"$20"},{"key":"CDM_ISAAC2022","type":"inproceedings","title":"On Constrained Intersection Representations of Graphs and Digraphs","authors":[{"name":"Ferdinando Cicalese","lastName":"Cicalese"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2022","month":"12","booktitle":"33rd International Symposium on Algorithms and Computation","shortbooktitle":"ISAAC","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ISAAC.2022.38","url":"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2022.38","abstract":"We study the problem of determining minimal directed intersection\nrepresentations of DAGs in a model introduced by [Kostochka, Liu,\nMachado, and Milenkovic, ISIT2019]: vertices are assigned color sets,\ntwo vertices are connected by an arc if and only if they share at\nleast one color and the tail vertex has a strictly smaller color set\nthan the head, and the goal is to minimize the total number of colors.\nWe show that the problem is polynomially solvable in the class of\ntriangle-free and Hamiltonian DAGs and also disclose the relationship\nof this problem with several other models of intersection\nrepresentations of graphs and digraphs.","bibtex":"$21"},{"key":"DFKMV2023","type":"misc","title":"On minimally tough chordal graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Blas Fernández","lastName":"Fernández"},{"name":"Gyula Y. Katona","lastName":"Katona"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kitti Varga","lastName":"Varga"}],"year":"2022","month":"10","day":"01","booktitle":"","shortbooktitle":"","journal":"","publisher":"","doi":"10.48550/arXiv.2210.00383","eprint":"2210.00383","url":"https://doi.org/10.48550/arXiv.2210.00383","abstract":"Katona and Varga showed that for any rational number $t \\in (1/2,1]$,\nno chordal graph is minimally $t$-tough, while Katona and Khan\ncharacterized all minimally $t$-tough, chordal graphs with $t \\le\n1/2$. We conjecture that no chordal graph is minimally $t$-tough for\nany $t>1$ and prove several results supporting the conjecture. In\nparticular, we show that for any $t>1/2$, no strongly chordal graph is\nminimally $t$-tough%, no split graph is minimally $t$-tough, and no\nchordal graph with a universal vertex is minimally $t$-tough.","bibtex":"@misc{DFKMV2023,\n  title         = {{On minimally tough chordal graphs}},\n  author        = {Dallard, Clément and Fernández, Blas and Katona, Gyula Y. and Milanič, Martin and Varga, Kitti},\n  abstract      = {Katona and Varga showed that for any rational number $t \\in (1/2,1]$,\nno chordal graph is minimally $t$-tough, while Katona and Khan\ncharacterized all minimally $t$-tough, chordal graphs with $t \\le\n1/2$. We conjecture that no chordal graph is minimally $t$-tough for\nany $t>1$ and prove several results supporting the conjecture. In\nparticular, we show that for any $t>1/2$, no strongly chordal graph is\nminimally $t$-tough%, no split graph is minimally $t$-tough, and no\nchordal graph with a universal vertex is minimally $t$-tough.},\n  archiveprefix = {arXiv},\n  eprint        = {2210.00383},\n  month         = {10},\n  year          = {2022},\n  doi           = {10.48550/arXiv.2210.00383},\n  primaryclass  = {math.CO},\n  day           = {01},\n  url           = {https://doi.org/10.48550/arXiv.2210.00383},\n}"},{"key":"DFGKM2024","type":"inproceedings","title":"Computing Tree Decompositions with Small Independence Number","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Fedor V. Fomin","lastName":"Fomin"},{"name":"Petr A. Golovach","lastName":"Golovach"},{"name":"Tuukka Korhonen","lastName":"Korhonen"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2024","month":"07","day":"02","booktitle":"51st International Colloquium on Automata, Languages, and Programming","shortbooktitle":"ICALP","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ICALP.2024.51","url":"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2024.51","abstract":"$22","bibtex":"$23"},{"key":"DMS_JCTB2024","type":"article","title":"Treewidth versus clique number. III. Tree-independence number of graphs with a forbidden structure","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2024","month":"07","booktitle":"","shortbooktitle":"","journal":"Journal of Combinatorial Theory, Series B","publisher":"","doi":"10.1016/j.jctb.2024.03.005","eprint":"2206.15092","url":"https://doi.org/10.1016/j.jctb.2024.03.005","abstract":"$24","bibtex":"$25"},{"key":"DMS_JCTB2024_1","type":"article","title":"Treewidth versus clique number. II. Tree-independence number","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2024","month":"01","booktitle":"","shortbooktitle":"","journal":"Journal of Combinatorial Theory, Series B","publisher":"","doi":"10.1016/j.jctb.2023.10.006","eprint":"2111.04543","url":"https://doi.org/10.1016/j.jctb.2023.10.006","abstract":"$26","bibtex":"$27"},{"key":"BDRS2024","type":"article","title":"Finding $k$-community structures in special graph classes","authors":[{"name":"Narmina Baghirova","lastName":"Baghirova"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Bernard Ries","lastName":"Ries"},{"name":"David Schindl","lastName":"Schindl"}],"year":"2024","month":"12","booktitle":"","shortbooktitle":"","journal":"Discrete Applied Mathematics","publisher":"","doi":"10.1016/j.dam.2024.07.033","eprint":"2206.14738","url":"https://doi.org/10.1016/j.dam.2024.07.033","abstract":"$28","bibtex":"$29"},{"key":"DMS_SIDMA2021","type":"article","title":"Treewidth versus Clique Number. I. Graph Classes with a Forbidden Structure","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2021","month":"11","day":"4","booktitle":"","shortbooktitle":"","journal":"SIAM Journal on Discrete Mathematics","publisher":"","doi":"10.1137/20M1352119","eprint":"2006.06067","url":"https://doi.org/10.1137/20M1352119","abstract":"$2a","bibtex":"$2b"},{"key":"CD_TCS2021","type":"article","title":"Colourful components in k-caterpillars and planar graphs","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"}],"year":"2021","month":"12","booktitle":"","shortbooktitle":"","journal":"Theoretical Computer Science","publisher":"","doi":"10.1016/j.tcs.2021.09.040","eprint":"1902.11191","url":"https://doi.org/10.1016/j.tcs.2021.09.040","abstract":"$2c","bibtex":"$2d"},{"key":"CDDLMMPP_ADT2021","type":"inproceedings","title":"Allocating Indivisible Items with Minimum Dissatisfaction on Preference Graphs","authors":[{"name":"Nina Chiarelli","lastName":"Chiarelli"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Andreas Darmann","lastName":"Darmann"},{"name":"Stefan Lendl","lastName":"Lendl"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Peter Muršič","lastName":"Muršič"},{"name":"Nevena Pivač","lastName":"Pivač"},{"name":"Ulrich Pferschy","lastName":"Pferschy"}],"year":"2021","month":"10","day":"27","booktitle":"Algorithmic Decision Theory","shortbooktitle":"ADT","journal":"","publisher":"","doi":"10.1007/978-3-030-87756-9_16","url":"https://doi.org/10.1007/978-3-030-87756-9_16","abstract":"We consider the task of allocating indivisible items to agents, when\neach agent’s preferences are captured by means of a directed acyclic\ngraph. The vertices of such a graph represent items and an arc ($a$,\n$b$) means that the respective agent prefers item $a$ over item $b$.\nThe dissatisfaction of an agent is measured by the number of\nnon-assigned items which are desired by the agent and for which no\nmore preferred item is given to the agent. The aim is to allocate the\nitems to the agents in a way that minimizes (i) the total\ndissatisfaction over all agents, or (ii) the maximum dissatisfaction\namong the agents. For both problems we study the status of\ncomputational complexity and obtain NP-hardness results as well as\npolynomial algorithms with respect to different underlying graph\nstructures, such as trees, stars, paths, and matchings.","bibtex":"$2e"},{"key":"DKM_IWOCA2021","type":"inproceedings","title":"Vertex Cover at Distance on H-Free Graphs","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Mirza Krbezlija","lastName":"Krbezlija"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2021","month":"06","day":"30","booktitle":"Combinatorial Algorithms","shortbooktitle":"IWOCA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-79987-8_17","url":"https://doi.org/10.1007/978-3-030-79987-8_17","abstract":"The question of characterizing graphs $H$ such that the Vertex Cover\nproblem is solvable in polynomial time in the class of $H$-free graphs\nis notoriously difficult and still widely open. We completely solve\nthe corresponding question for a distance-based generalization of\nvertex cover called distance-$k$ vertex cover, for any positive\ninteger $k$. In this problem the task is to determine, given a graph\n$G$ and an integer $\\ell$, whether $G$ contains a set of at most\n$\\ell$ vertices such that each edge of $G$ is at distance at most $k$\nfrom a vertex in the set. We show that for all $k \\ge 1$ and all\ngraphs $H$, the distance-$k$ vertex cover problem is solvable in\npolynomial time in the class of $H$-free graphs if $H$ is an induced\nsubgraph of $P_{2k+2} + sP_{\\max \\{k,2\\}}$ for some $s \\ge 0$, and\nNP-complete otherwise.","bibtex":"$2f"},{"key":"DGHKM2024","type":"article","title":"Graphs with at most two moplexes","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Robert Ganian","lastName":"Ganian"},{"name":"Meike Hatzel","lastName":"Hatzel"},{"name":"Matjaž Krnc","lastName":"Krnc"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2024","month":"09","booktitle":"","shortbooktitle":"","journal":"Journal of Graph Theory","publisher":"Wiley","doi":"10.1002/jgt.23102","eprint":"2106.10049","url":"https://doi.org/10.1002/jgt.23102","abstract":"$30","bibtex":"$31"},{"key":"DGHKM_LATIN2021","type":"inproceedings","title":"Graphs with Two Moplexes","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Robert Ganian","lastName":"Ganian"},{"name":"Meike Hatzel","lastName":"Hatzel"},{"name":"Matjaž Krnc","lastName":"Krnc"},{"name":"Martin Milanič","lastName":"Milanič"}],"year":"2021","booktitle":"XI Latin and American Algorithms, Graphs and Optimization Symposium","shortbooktitle":"LAGOS","journal":"","publisher":"","doi":"10.1016/j.procs.2021.11.031","url":"https://doi.org/10.1016/j.procs.2021.11.031","abstract":"$32","bibtex":"$33"},{"key":"BBDLM_ALGORITHMICA2021","type":"article","title":"On Girth and the Parameterized Complexity of Token Sliding and Token Jumping","authors":[{"name":"Valentin Bartier","lastName":"Bartier"},{"name":"Nicolas Bousquet","lastName":"Bousquet"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Kyle Lomer","lastName":"Lomer"},{"name":"Amer E. Mouawad","lastName":"Mouawad"}],"year":"2021","month":"09","booktitle":"","shortbooktitle":"","journal":"Algorithmica","publisher":"","doi":"10.1007/s00453-021-00848-1","eprint":"2007.01673","url":"https://doi.org/10.1007/s00453-021-00848-1","abstract":"$34","bibtex":"$35"},{"key":"BBDLM_ISAAC2020","type":"inproceedings","title":"On Girth and the Parameterized Complexity of Token Sliding and Token Jumping","authors":[{"name":"Valentin Bartier","lastName":"Bartier"},{"name":"Nicolas Bousquet","lastName":"Bousquet"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Kyle Lomer","lastName":"Lomer"},{"name":"Amer E Mouawad","lastName":"Mouawad"}],"year":"2020","month":"12","booktitle":"31st International Symposium on Algorithms and Computation","shortbooktitle":"ISAAC","journal":"","publisher":"Schloss Dagstuhl – Leibniz-Zentrum für Informatik","doi":"10.4230/LIPIcs.ISAAC.2020.44","url":"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2020.44","abstract":"$36","bibtex":"$37"},{"key":"DMS_WG2020","type":"inproceedings","title":"Treewidth Versus Clique Number in Graph Classes with a Forbidden Structure","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Martin Milanič","lastName":"Milanič"},{"name":"Kenny Štorgel","lastName":"Štorgel"}],"year":"2020","month":"10","day":"9","booktitle":"Graph-Theoretic Concepts in Computer Science","shortbooktitle":"WG","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-60440-0_8","url":"https://doi.org/10.1007/978-3-030-60440-0_8","abstract":"$38","bibtex":"$39"},{"key":"BCD_IPL2020","type":"article","title":"Graphs without a partition into two proportionally dense subgraphs","authors":[{"name":"Cristina Bazgan","lastName":"Bazgan"},{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"}],"year":"2020","month":"03","booktitle":"","shortbooktitle":"","journal":"Information Processing Letters","publisher":"","doi":"10.1016/j.ipl.2019.105877","eprint":"1806.10963","url":"https://doi.org/10.1016/j.ipl.2019.105877","abstract":"A proportionally dense subgraph (PDS) is an induced subgraph of\na graph such that each vertex in the PDS is adjacent to proportionally\nas many vertices in the subgraph as in the rest of the graph. In this\npaper, we study a partition of a graph into two proportionally dense\nsubgraphs, namely a $2$-PDS partition, with and without\nadditional constraint of connectivity of the subgraphs. We present two\ninfinite classes of graphs: one with graphs without a $2$-PDS\npartition, and another with graphs that only admit a disconnected\n$2$-PDS partition. These results answer some questions proposed by\nBazgan et al. [Algorithmica 80(6) (2018), 1890–1908].","bibtex":"$3a"},{"key":"BCDP_DAM2019","type":"article","title":"Proportionally dense subgraph of maximum size: Complexity and approximation","authors":[{"name":"Cristina Bazgan","lastName":"Bazgan"},{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Thomas Pontoizeau","lastName":"Pontoizeau"}],"year":"2019","month":"11","booktitle":"","shortbooktitle":"","journal":"Discrete Applied Mathematics","publisher":"","doi":"10.1016/j.dam.2019.07.010","eprint":"1903.06579","url":"https://doi.org/10.1016/j.dam.2019.07.010","abstract":"We define a proportionally dense subgraph (PDS) as an induced subgraph\nof a graph with the property that each vertex in the PDS is adjacent\nto proportionally as many vertices in the subgraph as in the graph. We\nprove that the problem of finding a PDS of maximum size is APX-hard on\nsplit graphs, and NP-hard on bipartite graphs. We also show that\ndeciding if a PDS is inclusion-wise maximal is co-NP-complete on\nbipartite graphs. Nevertheless, we present a simple polynomial-time\n$(2-\\frac{2}{\\Delta+1})$-approximation algorithm for the problem,\nwhere $\\Delta$ is the maximum degree of the graph. Finally, we show\nthat all Hamiltonian cubic graphs with $n$ vertices (except two) have\na PDS of size $\\lfloor \\frac{2n+1}{3} \\rfloor$, which we prove to be\nan upper bound on the size of a PDS in cubic graphs.","bibtex":"$3b"},{"key":"CD_IWOCA2019","type":"inproceedings","title":"Towards a Complexity Dichotomy for Colourful Components Problems on k-caterpillars and Small-Degree Planar Graphs","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"}],"year":"2019","month":"07","day":"10","booktitle":"Combinatorial Algorithms","shortbooktitle":"IWOCA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-25005-8_12","url":"https://doi.org/10.1007/978-3-030-25005-8_12","abstract":"$3c","bibtex":"$3d"},{"key":"CDP_CIAC2019","type":"inproceedings","title":"Complexity of Scheduling for DARP with Soft Ride Times","authors":[{"name":"Janka Chlebíková","lastName":"Chlebíková"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Niklas Paulsen","lastName":"Paulsen"}],"year":"2019","month":"04","day":"6","booktitle":"Algorithms and Complexity","shortbooktitle":"CIAC","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-030-17402-6_13","url":"https://doi.org/10.1007/978-3-030-17402-6_13","abstract":"The Dial-a-Ride problem may contain various constraints for\npickup-delivery requests, such as time windows and ride time\nconstraints. For a tour, given as a sequence of pickup and delivery\nstops, there exist polynomial time algorithms to find a schedule\nrespecting these constraints, provided that there exists one. However,\nif no feasible schedule exists, the natural question is to find a\nschedule minimising constraint violations. We model a generic\nfixed-sequence scheduling problem, allowing lateness and ride time\nviolations with linear penalty functions and prove its APX-hardness.\nWe also present an approach leading to a polynomial time algorithm if\nonly the time window constraints can be violated (by late visits).\nThen, we show that the problem can be solved in polynomial time if all\nthe ride time constraints are bounded by a constant. Lastly, we give a\npolynomial time algorithm for the instances where all the pickups\nprecede all the deliveries in the sequence of stops.","bibtex":"$3e"},{"key":"WCDG_ALGORITHMICA2018","type":"article","title":"Scaffolding Problems Revisited: Complexity, Approximation and Fixed Parameter Tractable Algorithms, and Some Special Cases","authors":[{"name":"Mathias Weller","lastName":"Weller"},{"name":"Annie Chateau","lastName":"Chateau"},{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Rodolphe Giroudeau","lastName":"Giroudeau"}],"year":"2018","month":"06","booktitle":"","shortbooktitle":"","journal":"Algorithmica","publisher":"","doi":"10.1007/s00453-018-0405-x","url":"https://doi.org/10.1007/s00453-018-0405-x","abstract":"This paper is devoted to new results about the scaffolding problem, an\nintegral problem of genome inference in bioinformatics. The problem\nconsists in finding a collection of disjoint cycles and paths covering\na particular graph called the “scaffold graph”. We examine the\ndifficulty and the approximability of the scaffolding problem in\nspecial classes of graphs, either close to trees, or very dense. We\npropose negative and positive results, exploring the frontier between\ndifficulty and tractability of computing and/or approximating a\nsolution to the problem. Also, we explore a new direction through\nrelated problems consisting in finding a family of edges having a\nstrong effect on solution weight.","bibtex":"$3f"},{"key":"DWCG_COCOA2016","type":"inproceedings","title":"Instance Guaranteed Ratio on Greedy Heuristic for Genome Scaffolding","authors":[{"name":"Clément Dallard","lastName":"Dallard"},{"name":"Mathias Weller","lastName":"Weller"},{"name":"Annie Chateau","lastName":"Chateau"},{"name":"Rodolphe Giroudeau","lastName":"Giroudeau"}],"year":"2016","month":"10","day":"31","booktitle":"Combinatorial Optimization and Applications","shortbooktitle":"COCOA","journal":"","publisher":"Springer, Cham","doi":"10.1007/978-3-319-48749-6_22","url":"https://doi.org/10.1007/978-3-319-48749-6_22","abstract":"$40","bibtex":"$41"}]}]}],["$L42"],"$L43"]}],"loading":null,"isPartial":false}
+42:["$","script","script-0",{"src":"/_next/static/chunks/d026181ac5beee1c.js","async":true}]
+43:["$","$L44",null,{"children":["$","$45",null,{"name":"Next.MetadataOutlet","children":"$@46"}]}]
+46:null
